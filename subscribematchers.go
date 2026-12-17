@@ -13,7 +13,7 @@ import (
 )
 
 const (
-	maxMatcherCount  = 100
+	maxMatcherCount  = 1000 // abdling: upstream v1.1.8 has 100; restored to the v0.24.2 value
 	maxPatternLength = 4096
 	// Known matcher parameter names are a few bytes long.
 	maxMatcherParamLength = 64

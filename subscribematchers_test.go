@@ -236,7 +236,10 @@ func TestParseMatchersSubscriptionEventsBudget(t *testing.T) {
 	_, err = h.parseMatchers(url.Values{"match": atBudget}, false)
 	require.ErrorIs(t, err, errSubscriptionEventsTooLong, "one byte over the budget")
 
-	ordinary := make([]string, maxMatcherCount)
+	// abdling: 100 is upstream's maxMatcherCount. At our 1000 the byte budgets
+	// (maxRequestURLPatternBytes, maxSubscriptionEventsMatchersLength), not
+	// the count, bound how many matchers of this length a request can carry.
+	ordinary := make([]string, 100)
 	for i := range ordinary {
 		ordinary[i] = "https://example.com/rooms/" + strconv.Itoa(i) + "/messages/:id"
 	}
