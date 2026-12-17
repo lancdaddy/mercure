@@ -1,6 +1,17 @@
 Mercure.rocks Hub
 Copyright (C) 2018-present Kévin Dunglas
 
+--------------------------------------------------------------------------------
+
+Modified by ABDLing, 2026-12-16
+
+This is a modified version of Mercure v1.1.8 (upstream commit
+80fd031c56f123077975ed4e1bad74d675c2f1aa). Change: maxMatcherCount in
+subscribematchers.go raised from 100 to 1000 (with one test adjusted).
+The modification is licensed under the same terms as Mercure:
+AGPL-3.0-only with the Mercure Library Exception v1.0 (see LICENSE and
+COPYRIGHT). Build instructions are in abdling/README.md.
+
 This product includes code from third-party projects, listed below.
 Release archives, packages and Docker images also ship
 THIRD_PARTY_LICENSES.md, which holds the licenses of the Go toolchain
